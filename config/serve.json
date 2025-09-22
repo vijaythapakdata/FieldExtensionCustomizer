@@ -1,0 +1,29 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/spfx-serve.schema.json",
+  "port": 4321,
+  "https": true,
+  "serveConfigurations": {
+    "default": {
+      "pageUrl": "https://y5sx6.sharepoint.com/sites/DevlopmentSite/Lists/Progress%20List/AllItems.aspx",
+      "fieldCustomizers": {
+        "Progress": {
+          "id": "5f3b580a-5840-4277-9736-ea62a021d049",
+          "properties": {
+            "sampleText": "Value"
+          }
+        }
+      }
+    },
+    "fieldCustomizer": {
+      "pageUrl": "https://y5sx6.sharepoint.com/sites/DevlopmentSite/Lists/Progress%20List/AllItems.aspx",
+      "fieldCustomizers": {
+        "Progress": {
+          "id": "5f3b580a-5840-4277-9736-ea62a021d049",
+          "properties": {
+            "sampleText": "Value"
+          }
+        }
+      }
+    }
+  }
+}
